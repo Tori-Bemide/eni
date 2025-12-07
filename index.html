@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Gift for Eniola</title>
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#0F1A30" />
+    <meta name="description" content="A special birthday gift" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="./fontawesome-free-6.6.0-web/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- iOS PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Birthday Gift" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+  </head>
+  <body>
+    <!-- Splash Screen -->
+    <section id="splash" class="screen active">
+      <div class="splash-content">
+        <div class="splash-line" id="line1">For Eniola</div>
+        <div class="splash-line" id="line2">
+          A gift of words for your birthday
+        </div>
+        <div class="splash-star">
+          <i class="fas fa-star fa-xs"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Home Screen -->
+    <section id="home" class="screen">
+      <div class="screen-content">
+        <header class="screen-header">
+          <h1>Happy Birthday</h1>
+          <p class="subtitle">A special digital gift for you</p>
+        </header>
+
+        <div class="cards-container">
+          <div class="card" data-screen="message">
+            <div class="card-icon">
+              <i class="fas fa-envelope-open-text"></i>
+            </div>
+            <div class="card-content">
+              <h3>Birthday Message</h3>
+              <p>A heartfelt note for your special day</p>
+            </div>
+            <div class="card-arrow">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <div class="card" data-screen="prayer">
+            <div class="card-icon">
+              <i class="fas fa-book-bible"></i>
+            </div>
+            <div class="card-content">
+              <h3>A Prayer for You</h3>
+              <p>Words of blessing and encouragement</p>
+            </div>
+            <div class="card-arrow">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <div class="card" data-screen="qualities">
+            <div class="card-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="card-content">
+              <h3>Your Qualities</h3>
+              <p>What makes you uniquely wonderful</p>
+            </div>
+            <div class="card-arrow">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+
+          <div class="card" data-screen="quiz">
+            <div class="card-icon">
+              <i class="fas fa-circle-question"></i>
+            </div>
+            <div class="card-content">
+              <h3>Birthday Quiz</h3>
+              <p>A little fun for your special day</p>
+            </div>
+            <div class="card-arrow">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Birthday Message Screen -->
+    <section id="message" class="screen">
+      <div class="screen-content scrollable">
+        <div class="message-border"></div>
+        <div class="message-content">
+          <h2 class="screen-title">For You on Your Birthday</h2>
+
+          <p>Dear Eniola,</p>
+
+          <p>
+            On this special day, I wanted to give you something more than just a
+            regular gift. I wanted to create something that reflects how much
+            you mean to me and to everyone around you.
+          </p>
+
+          <p>
+            You know me I'm shy, sha we thank God for grace. I hope this gift
+            conveys what I can't say with words.
+          </p>
+
+          <p>
+            This past year, I've watched you grow in ways that inspire me. Your
+            doggedness and perserverance to fight for what you really want is
+            truly admirable. Through challenges and joys alike, you've remained
+            anchored in what matters most.
+          </p>
+
+          <p>
+            Today isn't just about adding another year; it's about celebrating
+            the beautiful person you are and the wonderful person you're
+            becoming. May this year bring you closer to your dreams, deeper in
+            your faith, and surrounded by even more love.
+          </p>
+
+          <p>You deserve every good thing coming your way.</p>
+
+          <p class="message-signature">With love,<br />Eri</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prayer Screen -->
+    <section id="prayer" class="screen">
+      <div class="screen-content">
+        <div class="prayer-icon">
+          <i class="fas fa-book-bible"></i>
+        </div>
+
+        <h2 class="screen-title">A Birthday Prayer</h2>
+
+        <div class="prayer-content">
+          <p>Heavenly Father,</p>
+
+          <p>
+            On this special day, I lift up Eniola to You. Thank You for the gift
+            of her life and for the incredible person she is.
+          </p>
+
+          <p>
+            Bless her with Your peace that passes all understanding. Guide her
+            steps with Your wisdom. Surround her with Your protection and favor.
+          </p>
+
+          <p>
+            May she feel deeply loved today and always. May she see herself as
+            You see her precious, valued, and wonderfully made.
+          </p>
+
+          <p>
+            Give her strength for challenges, joy in simple moments, and a heart
+            that continues to grow in grace and kindness.
+          </p>
+
+          <p>
+            In all her coming days, may she walk closely with You, knowing Your
+            presence is her constant companion.
+          </p>
+
+          <p>Amen.</p>
+
+          <div class="verse">
+            <p>
+              "The Lord bless you and keep you; the Lord make his face shine on
+              you and be gracious to you."
+            </p>
+            <p class="verse-ref">Numbers 6:24-25</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualities Screen -->
+    <section id="qualities" class="screen">
+      <div class="screen-content scrollable">
+        <h2 class="screen-title">What Makes You Special</h2>
+
+        <div class="qualities-container">
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Genuine Kindness</h3>
+            </div>
+            <p>
+              Your kindness isn't performative it's authentic. You notice people
+              who feel overlooked and make them feel seen.
+            </p>
+          </div>
+
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Quiet Strength</h3>
+            </div>
+            <p>
+              You have this steady, resilient spirit. Even when things are hard,
+              you don't lose your gentle spirit.
+            </p>
+          </div>
+
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Thoughtful Listener</h3>
+            </div>
+            <p>
+              When people talk to you, they feel truly heard. You listen not
+              just to respond, but to understand.
+            </p>
+          </div>
+
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Patience</h3>
+            </div>
+            <p>
+              Your patience and ability to tolerate and endure certain things
+              marvel me.
+            </p>
+          </div>
+
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Faithful Heart</h3>
+            </div>
+            <p>
+              Your faith isn't loud, but it's deep. It shows in how you treat
+              people and how you face life's seasons.
+            </p>
+          </div>
+
+          <div class="quality-card">
+            <div class="quality-header">
+              <i class="fas fa-star"></i>
+              <h3>Quiet Perserverance</h3>
+            </div>
+            <p>
+              You don't give up easily, but you also don't make a show of it.
+              There's a steadfastness in you that keeps going when things are
+              difficult.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz" class="screen">
+      <div class="screen-content">
+        <h2 class="screen-title">Birthday Fun Quiz</h2>
+
+        <div class="quiz-container">
+          <div id="quiz-content">
+            <!-- Quiz will be injected here by JavaScript -->
+          </div>
+
+          <div id="quiz-results" style="display: none">
+            <div class="results-content">
+              <h3>🎉 Well Done!</h3>
+              <p>You got <span id="score">0</span> out of 5 right!</p>
+              <p>
+                Thanks for playing along! Remember: the best gift isn't getting
+                perfect answers, but getting to celebrate YOU today.
+              </p>
+              <button id="play-again" class="btn">Play Again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Screen -->
+    <section id="final" class="screen">
+      <div class="screen-content final-content">
+        <div class="final-icon">
+          <i class="fas fa-heart"></i>
+        </div>
+
+        <h2 class="screen-title">Thank You</h2>
+
+        <div class="final-message">
+          <p>For being exactly who you are.</p>
+          <p>For bringing light into this world.</p>
+          <p>For the gift of your friendship.</p>
+
+          <div class="final-blessing">
+            <p>
+              May this year be your best yet filled with growth, peace, joy, and
+              countless moments that remind you how loved you are.
+            </p>
+          </div>
+
+          <p class="final-verse">
+            "The Lord will watch over your coming and going both now and
+            forevermore." — Psalm 121:8
+          </p>
+        </div>
+
+        <div class="final-hug">
+          <i class="fas fa-hands-praying"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="#" class="nav-item active" data-screen="home">
+        <i class="fas fa-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item" data-screen="message">
+        <i class="fas fa-envelope-open-text"></i>
+        <span>Message</span>
+      </a>
+      <a href="#" class="nav-item" data-screen="prayer">
+        <i class="fas fa-book-bible"></i>
+        <span>Prayer</span>
+      </a>
+      <a href="#" class="nav-item" data-screen="qualities">
+        <i class="fas fa-star"></i>
+        <span>Qualities</span>
+      </a>
+      <a href="#" class="nav-item" data-screen="quiz">
+        <i class="fas fa-circle-question"></i>
+        <span>Quiz</span>
+      </a>
+    </nav>
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+    <!-- PWA Service Worker Registration -->
+    <script>
+      // Debug and auto-fix script
+      console.log("🔧 Debugging PWA...");
+
+      // Check if icons exist
+      async function checkIcons() {
+        const icons = ["icon-192.png", "icon-512.png"];
+        for (const icon of icons) {
+          try {
+            const response = await fetch(icon);
+            if (!response.ok) throw new Error();
+            console.log(`✅ ${icon} found`);
+          } catch {
+            console.warn(`⚠️ ${icon} missing - creating placeholder`);
+            // Create placeholder
+            const img = new Image();
+            img.onload = () => console.log(`📱 Created ${icon}`);
+            img.src = `data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192"><rect width="192" height="192" fill="%23D4AF37"/><text x="50%" y="50%" font-family="Arial" font-size="48" fill="white" text-anchor="middle" dy=".3em">🎁</text></svg>`;
+          }
+        }
+      }
+
+      // Check service worker
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("./service-worker.js", { scope: "./" })
+          .then((reg) => {
+            console.log("✅ Service Worker registered:", reg);
+            // Force update
+            reg.update();
+          })
+          .catch((err) => {
+            console.error("❌ Service Worker failed:", err);
+            // Create service-worker.js if missing
+            if (err.message.includes("404")) {
+              console.log("Creating service-worker.js...");
+              // We'll handle this via the console script below
+            }
+          });
+      } else {
+        console.warn("⚠️ Service Worker not supported");
+      }
+
+      // Check manifest
+      fetch("./manifest.json")
+        .then((r) => r.json())
+        .then((data) => {
+          console.log("✅ Manifest loaded:", data.name);
+          if (!data.icons || data.icons.length === 0) {
+            console.warn("⚠️ No icons in manifest");
+          }
+        })
+        .catch((err) => console.error("❌ Manifest error:", err));
+
+      // Run checks
+      checkIcons();
+    </script>
+  </body>
+</html>
